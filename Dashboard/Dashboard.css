@@ -1,0 +1,138 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+    color: #1e293b;
+}
+
+/* Sidebar */
+.col-md-2.bg-dark {
+    background: #172554 !important;
+    padding: 25px 15px !important;
+}
+
+.col-md-2 h4 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 35px !important;
+}
+
+.nav-link {
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #2563eb;
+    color: #ffffff !important;
+    transform: translateX(5px);
+}
+
+/* Main Content */
+.col-md-10 {
+    background-color: #f4f7fb;
+}
+
+/* Navbar */
+.navbar {
+    min-height: 65px;
+    border-radius: 12px !important;
+}
+
+.navbar h4 {
+    font-weight: 700;
+    color: #172554;
+    margin: 0;
+}
+
+/* Welcome Heading */
+h3 {
+    font-weight: 700;
+    color: #172554;
+}
+
+/* Dashboard Cards */
+.card {
+    border-radius: 14px;
+    transition: 0.3s ease;
+    background-color: #ffffff;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10) !important;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.card-body i {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.card-body h5 {
+    font-size: 15px;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.card-body h3 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 10px;
+    color: #172554;
+}
+
+/* Recent Students Table */
+.card.mt-5 {
+    border-radius: 14px;
+}
+
+.table {
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: #172554;
+    color: white;
+    padding: 14px;
+    font-size: 14px;
+}
+
+.table tbody td {
+    padding: 13px;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 767px) {
+
+    .col-md-2.bg-dark {
+        min-height: auto !important;
+    }
+
+    .col-md-10 {
+        padding: 15px !important;
+    }
+
+    .navbar {
+        gap: 10px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+}
