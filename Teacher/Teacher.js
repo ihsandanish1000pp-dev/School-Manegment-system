@@ -39,3 +39,4 @@ teacherForm.addEventListener("submit", function (event) {
   teacherForm.reset();
   localStorage.setItem("teacher", JSON.stringify(teacher));
 });
+

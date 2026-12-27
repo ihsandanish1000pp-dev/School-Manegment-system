@@ -48,3 +48,42 @@ student.forEach(function (item, index) {
         </tr>
     `;
 });
+
+let teachersBody = document.getElementById("teachersBody");
+
+teachersBody.innerHTML = "";
+
+teacher.forEach(function (item, index) {
+  teachersBody.innerHTML += `
+   
+        <tr> 
+          <td> ${index + 1} </td>
+          <td> ${item.teacherName} </td>
+          <td> ${item.teacherSubject} </td>
+          <td> ${item.teacherPhone} </td>
+          <td> ${item.teacherEmail} </td>
+          <td> ${item.teacherStatus} </td>
+          <td> ${item.teacherAddress}</td>
+        </tr>
+  `;
+});
+
+let feesBody = document.getElementById("feesBody");
+
+feesBody.innerHTML = "";
+
+totalFee.forEach(function (item, index) {
+  feesBody.innerHTML += `
+    <tr>
+            <td>${index + 1}</td>
+    <td>${item.studentName}</td>
+    <td>${item.className}</td>
+    <td>${item.TotalFee}</td>
+    <td>${item.paidFee}</td>
+    <td>${item.remainingFee}</td>
+    <td>${item.paymentDate}</td>
+            
+    </tr>
+  
+  `;
+});
