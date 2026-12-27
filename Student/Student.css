@@ -1,0 +1,145 @@
+
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+    color: #1e293b;
+}
+
+/* Dashboard Link */
+body > a {
+    display: inline-block;
+    margin: 20px 30px 0;
+    padding: 10px 18px;
+    background-color: #172554;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+body > a:hover {
+    background-color: #2563eb;
+}
+
+/* Page Heading */
+h1 {
+    color: #172554;
+    font-weight: 700;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 14px;
+    background-color: #ffffff;
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Card Heading */
+.card h4 {
+    color: #172554;
+    font-weight: 700;
+}
+
+.card h5 {
+    color: #64748b;
+    font-weight: 600;
+}
+
+.card h2 {
+    color: #2563eb;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* Form Labels */
+.form-label {
+    color: #334155;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Form Inputs */
+.form-control,
+.form-select {
+    padding: 12px;
+    border: 1px solid #dbe2ea;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Add Student Button */
+.btn-primary {
+    background-color: #2563eb;
+    border: none;
+    padding: 11px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* Students Table */
+.table {
+    vertical-align: middle;
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #172554;
+    color: white;
+    padding: 14px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 13px;
+    font-size: 14px;
+}
+
+.table tbody tr:hover {
+    background-color: #eff6ff;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+
+    .container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        padding: 15px !important;
+    }
+
+    body > a {
+        margin-left: 15px;
+    }
+}
